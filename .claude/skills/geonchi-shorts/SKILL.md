@@ -316,3 +316,39 @@ custom(사용자 선택 "한글날 정상진료 짧은 편"), 2026-10-08 제작,
 **14탄(치아 미백하면 약해진다? 팩트체크, 캘린더 D22) 게시 완료 (2026-10-24):** 릴스 https://www.instagram.com/reel/De3lhRMkxel/ (Media ID 18120742841000635). 상시 AI 표기 문구는 영상에서 뺌(사용자 결정, 의료인/실제 인물 없음), 캡션에 일반 건강정보 안내만.** 28s, 빌드 `assets/geonchi_shorts/ep14_build/build.py`, 캡션 `caption.txt`. 컷 2개(s1 거울, s3 엄지 설명) + 각 마지막 프레임 정지컷, 총 ~100 크레딧, 첫 테이크. Codex 검토 반영: 안전성 단정("정해진 방법이면 약해지지 않는다") 금지, 미백이 "표면 착색만"이라는 서술 금지(내부 색에도 작용), 시림/잇몸 자극 명시, 검진 먼저. 상시 AI 캐릭터 표기. 인스타 사전심의 대상 여부 미확인.
 다음 순서: 캐러셀(차기 팔레트 wine, 주제 미정). 미사용 캘린더: D3, D8, D17, D24(전후비교라 재구성 필요), D27.
 
+
+**15탄(스케일링 자주 하면 시려진다? 팩트체크, 캘린더 D17) 제작 완료·미게시 (2026-11-05):** `assets/geonchi_shorts/ep15_build/ep15_v1.mp4` (32.0s), 빌드 `ep15_build/build.py`, 캡션 `caption.txt`. 컷 2개(s1 걱정, s3 설명)+정지컷, ~65 크레딧, 첫 테이크. 대사: 스케일링이 이를 깎아서 시린 게 아님 / 치석 덮였던 부분 드러나며 일시적 시림 가능 / 치석 방치 시 잇몸 염증 악화 가능 / 만 19세 이상 연 1회 건강보험 / 시림 지속 시 검진. 사용자 확인 후 게시할 것(인스타 취소 불가). 주의: build.py는 fontTools 필요(`pip install fonttools`), `python -I`로 돌리면 못 찾음. 새 build.py를 heredoc로 생성하면 `\n`이 실제 줄바꿈으로 깨지니 Edit/Write 도구로 쓸 것.
+
+**15탄 게시 완료 (2026-11-05):** 릴스 https://www.instagram.com/reel/DfWBnH4k63j/ (Media ID 17955727089282658), 블로그 `dental-blog-autopost/scripts/geonchi15-post.html`, 캡처 `blog/ep15/`. 사용자가 영상 재생 후 "건치 올려줘"로 승인. 다음 순서: 캐러셀(green 치실·치간칫솔 대기).
+
+
+**19탄(겨울철 찬 공기 시림, custom) 제작 완료·미게시 (2026-12-09):** `assets/geonchi_shorts/ep19_build/ep19_v1.mp4` (28.6s), 빌드 `build.py`, 캡션 `caption.txt`. 컷 2개(s1 눈길 찌릿, s3 설명)+정지컷, ~65 크레딧, 첫 테이크. 사용자 재생 확인 후 게시할 것. 다음 캐러셀: green 치실·치간칫솔(제작 완료·미발행).
+
+
+**20탄(임플란트 주위점막염·주위염 관리, custom) 제작 완료·미게시 (2026-12-09):** `assets/geonchi_shorts/ep20_build/ep20_v1.mp4` (46.0s), `build.py`, `caption.txt`. 사용자 요청 "의학적인 일반 상식으로" 반영해 점막염/주위염 구분·통증 적음·위험요인·치실·정기검진 포함. 컷 2개(소파/욕실)+정지컷, ~65 크레딧. 19탄(겨울 시림)과 둘 다 사용자 재생 확인 후 게시. 18탄과 주제 겹치지 않게 회복기 아닌 장기 관리로 구성.
+
+
+**20탄 게시 완료 (2026-12-09):** 릴스 https://www.instagram.com/reel/DguBsvouy7q/ (Media ID 18134756963512862), 블로그 `dental-blog-autopost/scripts/geonchi20-post.html`, 캡처 `ep20_build/blog/`. 사용자 "임플란트 관리 건치 영상 올려줘"로 승인. 캐러셀(치실·치간칫솔 green) 먼저 12/9 발행 https://www.instagram.com/p/DguBhVVEimq/. 19탄(겨울 시림)은 제작 완료·미게시, 다음 순서는 캐러셀.
+
+
+**19탄 게시 완료 (2026-12-11):** 릴스 https://www.instagram.com/reel/DgznNGcRr2v/ (Media ID 18067630376528141), 블로그 `dental-blog-autopost/scripts/geonchi19-post.html`, 캡처 `ep19_build/blog/`. 사용자 "19탄 올려줘"로 승인. 다음 게시는 캐러셀.
+
+**21탄(양치해도 나는 입냄새, custom) 제작 완료·미게시 (2026-12-14):** `assets/geonchi_shorts/ep21_build/ep21_v1.mp4` (36.3s), `build.py`, `caption.txt`. 컷 2개(욕실 양치·설명)+정지컷, ~65 크레딧, 첫 테이크. 함께 만든 캐러셀: 이갈이·이 악물기(navy 8장) `assets/instagram_carousels/bruxism_checklist/` (`scripts/gen-bruxism-carousel.py`), 미발행. 둘 다 사용자 확인 후 게시.
+2026-12-14 사용자 "입냄새 관련된걸로 해줘": 21탄 짝 캐러셀을 `assets/instagram_carousels/bad_breath_checklist/` (navy 8장, `scripts/gen-bad-breath-carousel.py`)로 다시 제작, 미발행. 이갈이 캐러셀은 다음 차례용으로 보관.
+2026-12-14 발행: 입냄새 캐러셀 https://www.instagram.com/p/Dg6UP_FGBjJ/ (Media ID 18117046685227859), 치과지식 페이지 추가(커밋 22b70a7 푸시). 카카오 소식은 브라우저 연결 안 돼 미게시. 21탄 영상은 미게시(다음 게시 후보).
+
+**21탄 게시 완료 (2026-12-15):** 릴스 Media ID 18380006836242237, 블로그 `scripts/geonchi21-post.html`, 캡처 `ep21_build/blog/`. 사용자 "건치영상 업로드 해줘"로 승인. 카카오 소식(영상·캐러셀)은 미게시. 다음 게시는 캐러셀(이갈이 대기).
+
+**22탄(사랑니는 꼭 빼야 할까, custom, 학술적 톤) 제작 완료·미게시 (2026-12-17):** `assets/geonchi_shorts/ep22_build/ep22_v1.mp4` (38.9s), `build.py`, `caption.txt`. 컷 2개(소파/테이블)+정지컷, ~65 크레딧, 첫 테이크. 함께 만든 캐러셀: 잇몸 출혈 치은염·치주염(wine 8장) `assets/instagram_carousels/gum_bleeding_checklist/` (`scripts/gen-gum-bleeding-carousel.py`), 미발행. **2026-12-17 사용자 지시: "유익하고 의학적인 정보로", "좀 학식적인 것으로" — 용어·검사 방법 등 학술적 설명을 늘릴 것.** 미발행 캐러셀 대기: 이갈이(navy, bruxism_checklist), 잇몸 출혈(wine). 입냄새 캐러셀은 인스타 발행·카카오 미게시.
+2026-12-17 발행: 잇몸 출혈 캐러셀(wine) https://www.instagram.com/p/DhCKpLgGIN6/ (Media ID 18164357941506634), 치과지식 페이지 추가(커밋 1c23e91 푸시). 카카오 소식 미게시. 다음 게시는 건치 22탄 영상(ep22_v1.mp4). 이갈이 캐러셀은 대기.
+
+**22탄 게시 완료 (2026-12-18):** 릴스 https://www.instagram.com/reel/DhEowxFtoQK/ (Media ID 18176153887472798), 블로그 https://healthydentalwonju.blogspot.com/2026/12/22.html (`scripts/geonchi22-post.html`, 캡처 `ep22_build/blog/`). 사용자 "건치 올려줘"로 승인. 카카오 소식은 미게시(로그인 필요). 다음 게시는 캐러셀(이갈이 navy 대기).
+
+**23탄(자는 동안 이갈이와 마우스피스, custom) 제작 완료·미게시 (2026-12-22):** `assets/geonchi_shorts/ep23_build/ep23_v1.mp4` (37.7s), `build.py`, `caption.txt`. 사용자가 인스타 릴스 https://www.instagram.com/reels/Dfr4kGTRa_D/ (의인화한 이빨들이 밤새 이갈이, 마우스피스로 진정되는 외부 영상)를 참고하라고 해서 같은 주제(수면 이갈이+구강 내 장치)로 건치 캐릭터·원본 장면으로 새로 제작(복제 아님). 컷 2개(수면/마우스피스 설명)+정지컷, ~65 크레딧. 함께 만든 캐러셀: 수면 이갈이·마우스피스(ochre 8장) `assets/instagram_carousels/bruxism_splint_checklist/` (`scripts/gen-bruxism-splint-carousel.py`), 미발행. 기존 navy `bruxism_checklist`와 주제가 겹쳐 대체함(발행 안 함). 게시 대기: 잇몸·입냄새 카카오 소식 미게시, 23탄 영상, ochre 캐러셀.
+2026-12-22 사용자 피드백 반영: 23탄·ochre 캐러셀 모두 "마우스피스는 마찰을 줄여 치아 보호에 도움이 될 수 있다"로 마무리(한계 문구로 끝내면 내원 유도가 끊김). 단정 표현(효과 보장)은 피하고 "도움이 될 수 있다"까지만. 앞으로 장치·시술 소재도 한계로 끝내지 말고 이점(조건부)+상담 안내로 끝낼 것.
+
+**23탄·이갈이 캐러셀 게시 완료 (2026-12-22):** 캐러셀(ochre) https://www.instagram.com/p/DhPlZBOgfwo/ (Media ID 18104483258106993, 치과지식 페이지 추가·커밋 035f719 푸시), 릴스 https://www.instagram.com/reel/DhPlebyTxdV/ (Media ID 18017811359768061), 블로그 https://healthydentalwonju.blogspot.com/2026/12/23.html (`scripts/geonchi23-post.html`). 사용자 "캐러셀 먼저 올리고, 건치 영상 올려줘"로 승인. 카카오 소식 3건(입냄새·잇몸 출혈 캐러셀, 이갈이 캐러셀 포함 총 3개 + 영상 22·23탄)은 로그인 필요로 미게시. 다음 게시는 캐러셀.
+
+**24탄(연말 입속 마무리·스케일링/검진, custom) 제작 완료·미게시 (2026-12-23):** `assets/geonchi_shorts/ep24_build/ep24_v1.mp4` (34.3s), `build.py`, `caption.txt`. 컷 2개(달력/설명)+정지컷, ~65 크레딧. 짝 캐러셀(green 8장 `yearend_checkup_checklist`) 12/23 발행 https://www.instagram.com/p/DhSgTuygT21/ (Media ID 17940054879409852, 치과지식 추가·커밋 961e898 푸시). **사용자 지시: 24탄 영상은 2026-12-24(내일) 업로드** — 인스타 릴스+블로그(`geonchi24-post.html` 작성 필요). 올리기 전 재생 확인 여부 재확인. 카카오 소식 미게시.
+
+**24탄 게시 완료 (2026-12-28, 월 — 정기 루틴 첫날):** 릴스 Media ID 18125563393952857, 블로그 `scripts/geonchi24-post.html`(캡처 `ep24_build/blog/ep24_01~04.jpg`). 사용자 "오늘 월요일은 지금 바로 해서 올리자"로 승인. 카카오 소식 미게시. **이후 월·목 영상/화·금 캐러셀 08:00 자동 게시 — `.claude/skills/daily-posting-routine/SKILL.md` 참고.** 다음은 화요일 캐러셀(navy).
