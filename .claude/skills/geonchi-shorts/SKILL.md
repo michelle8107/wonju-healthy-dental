@@ -352,3 +352,5 @@ custom(사용자 선택 "한글날 정상진료 짧은 편"), 2026-10-08 제작,
 **24탄(연말 입속 마무리·스케일링/검진, custom) 제작 완료·미게시 (2026-12-23):** `assets/geonchi_shorts/ep24_build/ep24_v1.mp4` (34.3s), `build.py`, `caption.txt`. 컷 2개(달력/설명)+정지컷, ~65 크레딧. 짝 캐러셀(green 8장 `yearend_checkup_checklist`) 12/23 발행 https://www.instagram.com/p/DhSgTuygT21/ (Media ID 17940054879409852, 치과지식 추가·커밋 961e898 푸시). **사용자 지시: 24탄 영상은 2026-12-24(내일) 업로드** — 인스타 릴스+블로그(`geonchi24-post.html` 작성 필요). 올리기 전 재생 확인 여부 재확인. 카카오 소식 미게시.
 
 **24탄 게시 완료 (2026-12-28, 월 — 정기 루틴 첫날):** 릴스 Media ID 18125563393952857, 블로그 `scripts/geonchi24-post.html`(캡처 `ep24_build/blog/ep24_01~04.jpg`). 사용자 "오늘 월요일은 지금 바로 해서 올리자"로 승인. 카카오 소식 미게시. **이후 월·목 영상/화·금 캐러셀 08:00 자동 게시 — `.claude/skills/daily-posting-routine/SKILL.md` 참고.** 다음은 화요일 캐러셀(navy).
+
+**루틴 누락 보충 (2026-12-30):** 12/29(화) 자동 실행은 한글 프롬프트가 PowerShell 5.1 인자 인코딩에서 깨져 게시 없이 끝남(로그 `dental-blog-autopost/logs/daily-2026-12-29.log`). 러너를 ASCII 프롬프트+`RUN.md` 방식으로 수정. 놓친 화요일 캐러셀을 12/30에 보충 발행: 충치 진행 단계(navy) https://www.instagram.com/p/DhktKz7FBxs/ (Media ID 18159038056504251), 치과지식 페이지 추가. 다음: 12/31(목) 건치 영상 25탄.
