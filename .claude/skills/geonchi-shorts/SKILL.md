@@ -354,3 +354,5 @@ custom(사용자 선택 "한글날 정상진료 짧은 편"), 2026-10-08 제작,
 **24탄 게시 완료 (2026-12-28, 월 — 정기 루틴 첫날):** 릴스 Media ID 18125563393952857, 블로그 `scripts/geonchi24-post.html`(캡처 `ep24_build/blog/ep24_01~04.jpg`). 사용자 "오늘 월요일은 지금 바로 해서 올리자"로 승인. 카카오 소식 미게시. **이후 월·목 영상/화·금 캐러셀 08:00 자동 게시 — `.claude/skills/daily-posting-routine/SKILL.md` 참고.** 다음은 화요일 캐러셀(navy).
 
 **루틴 누락 보충 (2026-12-30):** 12/29(화) 자동 실행은 한글 프롬프트가 PowerShell 5.1 인자 인코딩에서 깨져 게시 없이 끝남(로그 `dental-blog-autopost/logs/daily-2026-12-29.log`). 러너를 ASCII 프롬프트+`RUN.md` 방식으로 수정. 놓친 화요일 캐러셀을 12/30에 보충 발행: 충치 진행 단계(navy) https://www.instagram.com/p/DhktKz7FBxs/ (Media ID 18159038056504251), 치과지식 페이지 추가. 다음: 12/31(목) 건치 영상 25탄.
+
+**25탄(아이 첫 어금니 6세 구치·치아 홈 메우기, custom) 게시 완료 (2026-12-31, 목 — 정기 루틴):** 릴스 Media ID 18158931403513048, 블로그 `scripts/geonchi25-post.html`(캡처 `ep25_build/blog/`). 38.2s, 컷 2개+정지컷, ~65 크레딧, 첫 테이크. 카카오 소식 미게시. 다음은 금요일 캐러셀(wine).
