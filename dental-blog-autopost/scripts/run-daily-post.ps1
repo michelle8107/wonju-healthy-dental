@@ -1,4 +1,4 @@
-# 정기 게시 러너: 월·목 건치 영상, 화·금 캐러셀. 작업 스케줄러가 매일 08:00에 호출한다.
+﻿# 정기 게시 러너: 월·목 건치 영상, 화·금 캐러셀. 작업 스케줄러가 매일 08:00에 호출한다.
 # 규칙: timeout + 프로세스 트리 종료 + 종료 후 잔여 프로세스 점검 (전역 CLAUDE.md)
 $ErrorActionPreference = 'Continue'
 $repo = 'D:\OneDrive\Claude_Dental Clinic'
@@ -15,21 +15,17 @@ switch ([int]$today.DayOfWeek) {
   default { "[$($today)] 게시 요일 아님, 종료" | Out-File $log -Append -Encoding utf8; exit 0 }
 }
 
-$prompt = @"
-오늘은 $($today.ToString('yyyy-MM-dd (dddd)'))이고 정기 게시 루틴 실행이다. 오늘 콘텐츠: $kind.
-.claude/skills/daily-posting-routine/SKILL.md 를 Skill 도구로 읽고 그대로 따라 인스타그램(+블로그/치과지식 페이지)에 게시하라.
-사용자에게 질문하지 말고(무인 실행), 안전 규칙의 중단 조건에 걸리면 게시하지 말고 사유를 출력하라.
-카카오 소식은 시도하지 말 것. 끝나면 게시 URL·Media ID·사용 크레딧을 요약하라.
-"@
+# 프롬프트는 ASCII만 사용 (PowerShell 5.1 인자 인코딩이 한글을 깨뜨림 — 2026-12-29 첫 실행 실패 원인). 한글 지침은 RUN.md 파일에서 읽게 한다.
+$kindEn = if ($kind -like '*영상*') { 'VIDEO' } else { 'CAROUSEL' }
+$prompt = "Scheduled run on $($today.ToString('yyyy-MM-dd')). Today's content type: $kindEn. Read .claude/skills/daily-posting-routine/RUN.md with the Read tool and follow it exactly. Unattended: ask no questions."
 
 "[$($today)] 시작: $kind" | Out-File $log -Append -Encoding utf8
 Set-Location $repo
 $errFile = "$log.err"
 $p = Start-Process -FilePath 'claude' -ArgumentList @(
-  '-p', $prompt,
+  '-p', ('"' + $prompt + '"'),
   '--permission-mode', 'acceptEdits',
-  '--allowedTools', 'Bash', 'PowerShell', 'Read', 'Write', 'Edit', 'Glob', 'Grep', 'Skill', 'WebFetch',
-  'mcp__claude_ai_Higgsfield__*'
+  '--allowedTools', '"Bash,PowerShell,Read,Write,Edit,Glob,Grep,Skill,WebFetch,mcp__claude_ai_Higgsfield__*"'
 ) -WorkingDirectory $repo -NoNewWindow -PassThru `
   -RedirectStandardOutput "$log.out" -RedirectStandardError $errFile
 
