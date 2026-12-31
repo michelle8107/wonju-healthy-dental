@@ -356,3 +356,5 @@ custom(사용자 선택 "한글날 정상진료 짧은 편"), 2026-10-08 제작,
 **루틴 누락 보충 (2026-12-30):** 12/29(화) 자동 실행은 한글 프롬프트가 PowerShell 5.1 인자 인코딩에서 깨져 게시 없이 끝남(로그 `dental-blog-autopost/logs/daily-2026-12-29.log`). 러너를 ASCII 프롬프트+`RUN.md` 방식으로 수정. 놓친 화요일 캐러셀을 12/30에 보충 발행: 충치 진행 단계(navy) https://www.instagram.com/p/DhktKz7FBxs/ (Media ID 18159038056504251), 치과지식 페이지 추가. 다음: 12/31(목) 건치 영상 25탄.
 
 **25탄(아이 첫 어금니 6세 구치·치아 홈 메우기, custom) 게시 완료 (2026-12-31, 목 — 정기 루틴):** 릴스 Media ID 18158931403513048, 블로그 `scripts/geonchi25-post.html`(캡처 `ep25_build/blog/`). 38.2s, 컷 2개+정지컷, ~65 크레딧, 첫 테이크. 카카오 소식 미게시. 다음은 금요일 캐러셀(wine).
+
+**캐러셀 발행 (2027-01-01, 금 — 정기 루틴):** 치아 균열·균열치 증후군(wine, 8장 `cracked_tooth_guide`) https://www.instagram.com/p/DhoXDxcExgY/ (Media ID 18065102672804822), 치과지식 추가·커밋 361ea3e. 카카오 소식 미게시. 다음은 월요일 건치 영상, 다음 캐러셀 팔레트는 ochre.
